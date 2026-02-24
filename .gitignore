@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+debug_*.html
+debug_*.png
+debug_*.json
+*.json
